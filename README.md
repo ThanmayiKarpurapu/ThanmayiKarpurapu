@@ -33,7 +33,6 @@ With a Master's in Business Analytics from the University of Maryland and a back
 
 - [Generative AI – RAG Chatbot](https://github.com/ThanmayiKarpurapu/RAG-Q-A-BOT-AWS-Bedrock-FAISS-Streamlit-) - Built a question-answering application using AWS Bedrock, FAISS, and Streamlit.
 - [RAG with FastAPI](https://github.com/ThanmayiKarpurapu/RAG-FASTAPI-PROJECT) - Developed a retrieval-augmented generation application using Python and FastAPI.
-- [Personal AI Agent](https://github.com/ThanmayiKarpurapu/Career-Conversation_-Personal-AI-Agent) - Developed an AI agent for personalized career conversations.
 - [Neural Networks – Image Classification](https://github.com/ThanmayiKarpurapu/Neural_Networks_ImageClassification) - Built a handwritten digit classification model using TensorFlow and Keras.
 
 ## 💼 Business Strategy & Case Studies
